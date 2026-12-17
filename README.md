@@ -44,7 +44,7 @@ An autonomous ground vehicle that localizes itself with a camera and AprilTag ma
 ## Other projects
 
 - **QR product sorting with PLC** (course project): camera QR scanning + PLC S7-1200 (TIA Portal), KEPServerEX, LabVIEW monitoring, servo mechanism.
-- **[fox-ai-mod](https://github.com/Mr-Finf/fox-ai-mod)**: Fabric mod for Minecraft adding AI behavior to foxes (Java).
+- **[fox-ai-mod](https://github.com/HdkhoaXXI/fox-ai-mod)**: Fabric mod for Minecraft adding AI behavior to foxes (Java).
 
 ---
 
