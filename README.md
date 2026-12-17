@@ -1,4 +1,4 @@
-<p align="center"><a href="#english">🇬🇧 English</a> · <a href="#tieng-viet">🇻🇳 Tiếng Việt</a></p>
+<p align="center"><b><a href="#english">English</a> · <a href="#tieng-viet">Tiếng Việt</a></b></p>
 
 <a id="english"></a>
 
