@@ -2,7 +2,7 @@
 
 <a id="english"></a>
 
-# Hi, I'm Hoang Dang Khoa 👋
+# Hi, I'm Hoang Dang Khoa !
 
 Final-year student in **Control and Automation Engineering Technology** at the
 **University of Technology and Education – The University of Da Nang** (expected graduation 2027), based in Da Nang, Vietnam.
@@ -50,7 +50,7 @@ An autonomous ground vehicle that localizes itself with a camera and AprilTag ma
 
 <a id="tieng-viet"></a>
 
-# Xin chào, mình là Hoàng Đăng Khoa 👋
+# Xin chào, mình là Hoàng Đăng Khoa !
 
 Sinh viên năm cuối ngành **Công nghệ Kỹ thuật Điều khiển và Tự động hóa**,
 **Trường Đại học Sư phạm Kỹ thuật – Đại học Đà Nẵng** (dự kiến tốt nghiệp 2027), sống tại Đà Nẵng.
